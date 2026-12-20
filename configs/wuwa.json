@@ -1,0 +1,63 @@
+{
+  "game": "Wuthering Waves",
+  "currency_name": "Astrite",
+  "cost_per_pull": 160,
+  "banners": {
+    "featured_character": {
+      "label": "Featured Character (5★)",
+      "hard_pity": 80,
+      "has_5050": true,
+      "rate_up_chance": 0.5,
+      "max_copies": 7,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 70, "base_rate": 0.048, "increment": 0.04 },
+        { "start": 71, "end": 75, "base_rate": 0.288, "increment": 0.08 },
+        { "start": 76, "end": 79, "base_rate": 0.708, "increment": 0.10 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "standard_character": {
+      "label": "Standard Character (5★)",
+      "hard_pity": 80,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 7,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 70, "base_rate": 0.048, "increment": 0.04 },
+        { "start": 71, "end": 75, "base_rate": 0.288, "increment": 0.08 },
+        { "start": 76, "end": 79, "base_rate": 0.708, "increment": 0.10 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "featured_weapon": {
+      "label": "Featured Weapon (5★)",
+      "hard_pity": 80,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 5,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 70, "base_rate": 0.048, "increment": 0.04 },
+        { "start": 71, "end": 75, "base_rate": 0.288, "increment": 0.08 },
+        { "start": 76, "end": 79, "base_rate": 0.708, "increment": 0.10 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "standard_weapon": {
+      "label": "Standard Weapon (5★)",
+      "hard_pity": 80,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 5,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 70, "base_rate": 0.048, "increment": 0.04 },
+        { "start": 71, "end": 75, "base_rate": 0.288, "increment": 0.08 },
+        { "start": 76, "end": 79, "base_rate": 0.708, "increment": 0.10 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    }
+  }
+}

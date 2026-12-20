@@ -1,0 +1,55 @@
+{
+  "game": "Neverness to Everness (NTE)",
+  "currency_name": "Currency",
+  "cost_per_pull": 160,
+  "banners": {
+    "featured_character": {
+      "label": "Featured Character (S-Rank)",
+      "hard_pity": 90,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 7,
+      "soft_pity_rules": [
+        { "start": 1, "end": 70, "base_rate": 0.006, "increment": 0.0 },
+        { "start": 71, "end": 89, "base_rate": 0.056, "increment": 0.05 },
+        { "start": 90, "end": 90, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "standard_character": {
+      "label": "Standard Character (S-Rank)",
+      "hard_pity": 90,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 7,
+      "soft_pity_rules": [
+        { "start": 1, "end": 70, "base_rate": 0.006, "increment": 0.0 },
+        { "start": 71, "end": 89, "base_rate": 0.056, "increment": 0.05 },
+        { "start": 90, "end": 90, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "featured_weapon": {
+      "label": "Featured Weapon (S-Rank)",
+      "hard_pity": 80,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 5,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 79, "base_rate": 0.068, "increment": 0.06 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "standard_weapon": {
+      "label": "Standard Weapon (S-Rank)",
+      "hard_pity": 80,
+      "has_5050": false,
+      "rate_up_chance": 1.0,
+      "max_copies": 5,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 79, "base_rate": 0.068, "increment": 0.06 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    }
+  }
+}

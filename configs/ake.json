@@ -1,0 +1,59 @@
+{
+  "game": "Arknights: Endfield (AKE)",
+  "currency_name": "Oroberyl",
+  "cost_per_pull": 500,
+  "banners": {
+    "featured_character": {
+      "label": "Featured Character (6★)",
+      "hard_pity": 80,
+      "has_5050": true,
+      "has_guarantee": false,
+      "spark_pity": 120,
+      "rate_up_chance": 0.5,
+      "max_copies": 6,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 79, "base_rate": 0.058, "increment": 0.05 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "standard_character": {
+      "label": "Standard Character (6★)",
+      "hard_pity": 80,
+      "has_5050": false,
+      "has_guarantee": true,
+      "rate_up_chance": 1.0,
+      "max_copies": 6,
+      "soft_pity_rules": [
+        { "start": 1, "end": 65, "base_rate": 0.008, "increment": 0.0 },
+        { "start": 66, "end": 79, "base_rate": 0.058, "increment": 0.05 },
+        { "start": 80, "end": 80, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "featured_weapon": {
+      "label": "Featured Weapon (6★)",
+      "hard_pity": 40,
+      "has_5050": true,
+      "has_guarantee": false,
+      "spark_pity": 80,
+      "rate_up_chance": 0.25,
+      "max_copies": 6,
+      "soft_pity_rules": [
+        { "start": 1, "end": 39, "base_rate": 0.04, "increment": 0.0 },
+        { "start": 40, "end": 40, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    },
+    "standard_weapon": {
+      "label": "Standard Weapon (6★)",
+      "hard_pity": 40,
+      "has_5050": false,
+      "has_guarantee": true,
+      "rate_up_chance": 1.0,
+      "max_copies": 6,
+      "soft_pity_rules": [
+        { "start": 1, "end": 39, "base_rate": 0.04, "increment": 0.0 },
+        { "start": 40, "end": 40, "base_rate": 1.0, "increment": 0.0 }
+      ]
+    }
+  }
+}
